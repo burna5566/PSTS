@@ -2,7 +2,9 @@
 
 ## Role and Class Ownership Sign-Off
 
-![Larteh Presbyterian SHS Logo Placeholder - Insert School Logo Here](../assets/logo-placeholder.svg)
+![Larteh Presbyterian SHS Logo](../assets/school-logo.png)
+
+If the logo does not render, place the image at assets/school-logo.png.
 
 School: Larteh Presbyterian SHS  
 District: Akwapim North  
