@@ -63,3 +63,62 @@ Phase 1 focuses on:
 - [supabase/migrations/0003_security_hardening.sql](supabase/migrations/0003_security_hardening.sql)
 
 Security note: apply all migrations in order. The hardening migration remediates critical access-control and governance gaps identified during review.
+
+## Phase 1 Environment Setup
+
+Minimum tools:
+
+- Flutter 3.41+
+- Dart 3.11+
+- Node.js 20+
+- Docker Desktop / Docker Engine
+
+Quick start:
+
+1. Run the local environment check script:
+
+```bash
+./scripts/phase1_env_check.sh
+```
+
+2. Create local environment file from template:
+
+```bash
+cp .env.example .env
+```
+
+3. Authenticate and link Supabase CLI (via npx, no global install required):
+
+```bash
+npx --yes supabase@latest login
+npx --yes supabase@latest link --project-ref <your-project-ref>
+```
+
+4. Push migrations in order:
+
+```bash
+npx --yes supabase@latest db push
+```
+
+5. Bootstrap first school admin (headmistress) in Supabase SQL editor:
+
+```sql
+select public.bootstrap_headmistress(
+	p_school_name => 'Larteh Presbyterian SHS',
+	p_full_name => 'Headmistress Name',
+	p_phone => '+233XXXXXXXXX',
+	p_email => 'headmistress@example.edu.gh'
+);
+```
+
+6. Start Flutter Phase 1 app scaffolding (when app directory is added):
+
+```bash
+flutter create app
+```
+
+Optional helper: run a guided setup helper script before Supabase login.
+
+```bash
+./scripts/phase1_setup.sh
+```

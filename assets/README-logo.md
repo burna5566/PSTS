@@ -1,15 +1,21 @@
-# School Logo Placement
+# School Logo Assets
 
-Save the official school crest image in this folder as:
+Canonical file used by documents:
 
 - school-logo.png
 
-Then the sign-off document will render it automatically:
+Optional source file (original upload/archive):
+
+- logo-source.jpeg
+
+Do not add additional production logo filenames. Keep a single canonical PNG.
+
+Current quality standard:
+
+- PNG format with transparent background
+- recommended width: 600px to 1200px
+- keep aspect ratio unchanged
+
+Primary usage:
 
 - docs/16-role-class-ownership-signoff.md
-
-Recommended image:
-
-- PNG format
-- transparent background if possible
-- width between 500px and 1200px

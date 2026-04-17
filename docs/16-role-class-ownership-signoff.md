@@ -2,9 +2,11 @@
 
 ## Role and Class Ownership Sign-Off
 
-![Larteh Presbyterian SHS Logo](../assets/school-logo.png)
+<p align="center">
+	<img src="../assets/school-logo.png" alt="Larteh Presbyterian SHS Logo" width="150" />
+</p>
 
-If the logo does not render, place the image at assets/school-logo.png.
+<p align="center"><strong>Larteh Presbyterian SHS</strong></p>
 
 School: Larteh Presbyterian SHS  
 District: Akwapim North  
@@ -119,4 +121,4 @@ Date: ____________________________________________
 - Keep this document as A4 portrait.
 - Set print scale to fit width.
 - Keep tables on one page where possible.
-- Insert official school logo in the placeholder area before final export.
+- Use the official logo file at `assets/school-logo.png`.
