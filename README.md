@@ -66,6 +66,13 @@ Security note: apply all migrations in order. The hardening migration remediates
 
 ## Phase 1 Environment Setup
 
+Current default profile is development-testing only.
+
+- paid SMS is disabled
+- live MoMo charging is disabled
+- mock payment and mock SMS flows are enabled
+- Supabase sandbox development is supported
+
 Minimum tools:
 
 - Flutter 3.41+
@@ -85,6 +92,18 @@ Quick start:
 
 ```bash
 cp .env.example .env
+```
+
+Confirm these values in `.env` for dev-test mode:
+
+```dotenv
+APP_ENV=development
+PSTS_MODE=dev_test
+ENABLE_SMS=false
+ENABLE_MOMO=false
+USE_MOCK_PAYMENTS=true
+USE_MOCK_SMS=true
+MTN_MOMO_ENV=sandbox
 ```
 
 3. Authenticate and link Supabase CLI (via npx, no global install required):
